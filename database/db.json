@@ -1,0 +1,40 @@
+{
+  "employees": [
+    {
+      "ename": "tharshne",
+      "email": "werdal156@gmail.com",
+      "designation": "SDE ii",
+      "id": 10
+    },
+    {
+      "ename": "anu",
+      "email": "fggfjgku@mail.com",
+      "designation": "SDE",
+      "id": 11
+    },
+    {
+      "ename": "kathir",
+      "email": "qweeku@mail.com",
+      "designation": "SDE",
+      "id": 1711
+    },
+    {
+      "ename": "priya",
+      "email": "fggfjgku@mail.com",
+      "designation": "SDE",
+      "id": 15
+    },
+    {
+      "ename": "arun",
+      "email": "qweru@mail.com",
+      "designation": "SDE",
+      "id": 16
+    },
+    {
+      "ename": "surya",
+      "email": "jgku@mail.com",
+      "designation": "SDE",
+      "id": 18
+    }
+  ]
+}
